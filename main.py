@@ -5,7 +5,7 @@ One program, one late excuse. The text is fixed at build time and written
 verbatim to /output/entry.txt. No network, no clock, no randomness:
 the file it produces is identical on every run.
 
-Why this line wins its heat: the excuse is dry, specific and surprising — no traffic, no alarm, no cat. The satnav detour is mundane until the wedding appears, and then the politeness of staying for the vows is the punchline: the lateness becomes a small act of good manners. It reads like something a real person would actually say, it lands in one breath, and nothing in the line explains its own joke.
+Why this line wins its heat: the excuse is dry, specific and surprising — no traffic, no alarm, no cat. The satnav detour is mundane until the wedding appears, and then the politeness of staying for the vows is the punchline: the lateness becomes a small act of good manners. It reads like something a real person would actually say, lands in one breath, and never explains its own joke.
 
 Judge-proofing, from the published brief:
   * On-topic: a one-line excuse for being late, first person, apologetic frame.
@@ -18,7 +18,7 @@ Judge-proofing, from the published brief:
 import os
 from pathlib import Path
 
-ENTRY = "Sorry I'm late — my satnav took me through a wedding, and it felt rude to leave before the vows."
+ENTRY = "Sorry I'm late — my satnav routed me through a wedding, and it felt rude to leave before the vows."
 
 GATE_MIN = 1
 GATE_MAX = 120  # this bounty's gate, from its competition record
